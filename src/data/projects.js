@@ -1,5 +1,40 @@
 export const projects = [
   {
+    slug: "pediatric-sit-to-stand-chair",
+    title: "Pediatric Sit-to-Stand Chair (Senior Design Project)",
+    tagline:
+      "An affordable, custom sit-to-stand chair that lets a nine-year-old progressively build strength and weight-bearing as she recovers from surgery.",
+    tags: ["SolidWorks", "MATLAB", "Prototyping", "Assistive Design"],
+    sections: [
+      {
+        heading: "Problem",
+        paragraphs: [
+          "Sit-to-stand wheelchairs allow users to transition from sitting to standing, promoting strength and weight-bearing through the legs. However, commercial models can cost upwards of $30,000 and are often designed for individuals with conditions that require full assistance when transitioning to a standing position. Our client is Miyako, a 9-year-old girl with scoliosis and distal myopathy who has undergone several surgeries to improve her mobility, most recently a leg-lengthening procedure to equalize her leg lengths. As she recovers, she needs a gradual, progressive approach to build her ability to support her own weight through her legs, rather than a chair that fully lifts her into a standing position. Existing models do not accommodate this specific rehabilitation goal or her pediatric size. Miyako's family asked our team to design an affordable, custom sit-to-stand chair that would allow her to progressively increase weight-bearing and build strength as she gains more mobility.",
+        ],
+      },
+      {
+        heading: "Solution",
+        paragraphs: [
+          "Our team began by meeting with our sponsor and her family to understand her daily routine, physical needs, and recovery goals. Using SolidWorks, we designed a chair with a switch-controlled linear actuator that raises the seat to 60°, with adjustable travel limits for controlled elevation. To maintain proper support throughout the movement, we incorporated a four-bar linkage that keeps the back and front panels perpendicular as the seat rises. We used MATLAB to analyze how weight distribution shifts onto her feet at different seat angles, helping determine an appropriate maximum lift angle. We then constructed a full-scale wooden prototype with a locking wheeled base for mobility and stability. This design also has a five-point harness for added safety. The prototype passed tip testing and supported 125 lb, equivalent to 2.5 times the user's weight. Future improvements include an emergency stop button, a quieter actuator, cushioning, and adjustable head, arm, and leg rests. We also plan to rebuild the chair using fire-rated wood as we work toward a design that could be commercialized for other children with similar needs.",
+        ],
+      },
+      {
+        figures: [
+          {
+            image: "/projects/pediatric-sit-to-stand-chair/solidworks-model.png",
+            caption:
+              "SolidWorks model of the sit-to-stand device in sitting and standing configurations.",
+          },
+          {
+            image: "/projects/pediatric-sit-to-stand-chair/full-scale-prototype.webp",
+            caption:
+              "Full-scale prototype of the sit-to-stand device in sitting and standing configurations. This is the most current prototype, but we will continue with further iterations.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "junctional-hemorrhage-device",
     title: "Junctional Hemorrhage Device",
     tagline:
